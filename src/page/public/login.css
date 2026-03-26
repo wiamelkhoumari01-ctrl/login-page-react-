@@ -1,0 +1,60 @@
+body{
+  margin:0px;
+  padding:0px;
+}
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #eef0f3;
+}
+
+.login-box {
+  background: white;
+  width: 350px;
+  padding: 30px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  box-shadow: 0 0 12px rgba(0,0,0,0.1);
+}
+
+.login-box input {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+button {
+  padding: 12px;
+  /*background: #0077ff;*/
+  background: rgb(5, 69, 36);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease; 
+}
+button:hover{ 
+    transform: scale(0.99); 
+    opacity:0.95; 
+}
+
+
+.error {
+    background: #ffdddd;
+    padding: 10px;
+    border-radius: 5px;
+    color: #b30000;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.remember-container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+}

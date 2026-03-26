@@ -1,0 +1,96 @@
+/* ========== GLOBAL ========== */
+body {
+  background-color: #f4f8f5;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* ========== TITRES ========== */
+.page-title {
+  color: #1f3d2b;
+  font-weight: 700;
+}
+
+/* ========== SEARCH INPUT ========== */
+.search-input {
+  border-radius: 30px;
+  padding: 10px 20px;
+  border: 1px solid #cfe6d8;
+}
+
+.search-input:focus {
+  border-color: #3b7d5a;
+  box-shadow: 0 0 0 0.2rem rgba(59, 125, 90, 0.25);
+}
+
+/* ========== CARD STYLE ========== */
+.green-card {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  border: none;
+  box-shadow: 0 10px 30px rgba(31, 61, 43, 0.12);
+}
+
+/* ========== TABLE ========== */
+.table thead {
+  background-color: #e6f4ec;
+}
+
+.table th {
+  color: #1f3d2b;
+  font-weight: 600;
+  border: none;
+}
+
+.table td {
+  vertical-align: middle;
+  border-color: #eef3f0;
+}
+
+/* ========== IMAGE THUMBNAIL ========== */
+.event-thumb {
+  width: 70px;
+  height: 70px;
+  object-fit: cover;
+  border-radius: 14px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* ========== BUTTONS ========== */
+.btn-green {
+  background-color: #3b7d5a;
+  color: white;
+  border-radius: 30px;
+  padding: 6px 16px;
+  border: none;
+}
+
+.btn-green:hover {
+  background-color: #2f6448;
+}
+
+.btn-outline-green {
+  border: 1px solid #3b7d5a;
+  color: #3b7d5a;
+  border-radius: 30px;
+}
+
+.btn-outline-green:hover {
+  background-color: #3b7d5a;
+  color: white;
+}
+
+/* ========== DELETE MODAL ========== */
+.delete-box {
+  background: white;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+/* ========== EMPTY STATE ========== */
+.empty-state {
+  text-align: center;
+  color: #6c8c7b;
+  padding: 60px 0;
+}
